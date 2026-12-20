@@ -2,7 +2,7 @@
 
 php-uploader is a tiny, framework-free PHP page that lets anyone upload one or many files to a web server, lists the uploaded files as direct links, and can wipe them all. There is no database, no build step and no login.
 
-Version (from `About.txt`): 1.1.0. Default branch: `master`. Author: Al Mamun (asifulmamun). License: MIT.
+Version (from `About.txt`): 1.1.0. Default branch: `main`. Author: Al Mamun (asifulmamun). License: MIT.
 
 ## Stack
 
